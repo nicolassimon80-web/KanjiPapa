@@ -1,0 +1,1226 @@
+[
+  {
+    "categorie": "Verbes",
+    "hiragana": "はなします",
+    "kanji": "話します",
+    "francais": "parler"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "たべます",
+    "kanji": "食べます",
+    "francais": "manger"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "でかけます",
+    "kanji": "出かけます",
+    "francais": "sortir"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "およぎます",
+    "kanji": "泳ぎます",
+    "francais": "nager"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "はしります",
+    "kanji": "走ります",
+    "francais": "courir"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "みます",
+    "kanji": "見ます",
+    "francais": "voir"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "よみます",
+    "kanji": "読みます",
+    "francais": "lire"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "あそびます",
+    "kanji": "遊びます",
+    "francais": "jouer"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "といいます",
+    "kanji": "と言います",
+    "francais": "s'appeler"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "おきます",
+    "kanji": "起きます",
+    "francais": "se réveiller"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "いきます",
+    "kanji": "行きます",
+    "francais": "aller"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "あきます",
+    "kanji": "開きます",
+    "francais": "ouvrir (magasin)"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "かいます",
+    "kanji": "買います",
+    "francais": "acheter"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "きます",
+    "kanji": "来ます",
+    "francais": "venir"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "ひっこします",
+    "kanji": "引っ越します",
+    "francais": "déménager"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "やすみます",
+    "kanji": "休みます",
+    "francais": "se reposer"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "すわります",
+    "kanji": "座ります",
+    "francais": "s'asseoir"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "のみます",
+    "kanji": "飲みます",
+    "francais": "boire"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "よやくします",
+    "kanji": "予約します",
+    "francais": "réserver"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "あいます",
+    "kanji": "会います",
+    "francais": "rencontrer"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "かえります",
+    "kanji": "帰ります",
+    "francais": "rentrer"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "つくります",
+    "kanji": "作ります",
+    "francais": "préparer"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "あるきます",
+    "kanji": "歩きます",
+    "francais": "marcher"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "うんどうします",
+    "kanji": "運動します",
+    "francais": "faire de l’exercice"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "ききます",
+    "kanji": "聞きます",
+    "francais": "demander"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "はじまります",
+    "kanji": "始まります",
+    "francais": "commencer"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "かきます",
+    "kanji": "書きます",
+    "francais": "écrire"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "あがります",
+    "kanji": "上がります",
+    "francais": "monter l’escalier"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "とまります",
+    "kanji": "泊まります",
+    "francais": "passer la nuit"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "つかいます",
+    "kanji": "使います",
+    "francais": "utiliser"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "でます",
+    "kanji": "出ます",
+    "francais": "quitter"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "のります",
+    "kanji": "乗ります",
+    "francais": "monter à bord"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "おくります",
+    "kanji": "送ります",
+    "francais": "envoyer (message)"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "つきます",
+    "kanji": "着きます",
+    "francais": "arriver"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "おくれます",
+    "kanji": "遅れます",
+    "francais": "être en retard"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "いそぎます",
+    "kanji": "急ぎます",
+    "francais": "se dépêcher"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "すいます",
+    "kanji": "吸います",
+    "francais": "fumer"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "ねます",
+    "kanji": "寝ます",
+    "francais": "dormir"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "つかれます",
+    "kanji": "疲れます",
+    "francais": "être fatigué"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "おどります",
+    "kanji": "踊ります",
+    "francais": "danser"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "よやくをいれます",
+    "kanji": NaN,
+    "francais": "prendre rdv"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "なでます",
+    "kanji": NaN,
+    "francais": "caresser"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "とります",
+    "kanji": "撮ります",
+    "francais": "prendre une photo"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "みつけます",
+    "kanji": "見つけます",
+    "francais": "trouver"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "ひかります",
+    "kanji": "光ります",
+    "francais": "briller"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "さがします",
+    "kanji": "探します",
+    "francais": "chercher"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "もどります",
+    "kanji": "戻ります",
+    "francais": "retourner quelque part"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "あらいます",
+    "kanji": "洗います",
+    "francais": "laver (les mains)"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "ならびます",
+    "kanji": "並びます",
+    "francais": "faire la queue"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "わたります",
+    "kanji": "渡ります",
+    "francais": "traverser"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "さきます",
+    "kanji": "咲きます",
+    "francais": "fleurir"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "やめます",
+    "kanji": "辞めます",
+    "francais": "démissionner"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "こわれます",
+    "kanji": "壊れます",
+    "francais": "tomber en panne"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "おこります",
+    "kanji": "怒ります",
+    "francais": "être en colère"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "しょうかいします",
+    "kanji": "紹介します",
+    "francais": "présenter"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "わすれます",
+    "kanji": "忘れます",
+    "francais": "oublier"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "しらべます",
+    "kanji": "調べます",
+    "francais": "enquêter"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "はらいます",
+    "kanji": "払います",
+    "francais": "payer"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "まわります",
+    "kanji": "回ります",
+    "francais": "parcourir"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "ぬぎます",
+    "kanji": "脱ぎます",
+    "francais": "enlever (ses chaussures)"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "ちゅうもんします",
+    "kanji": "注文します",
+    "francais": "commander"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "あけます",
+    "kanji": "開けます",
+    "francais": "ouvrir (fenêtre)"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "かります",
+    "kanji": "借ります",
+    "francais": "emprunter"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "はきます",
+    "kanji": "履きます",
+    "francais": "enfiler"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "にいいます",
+    "kanji": "に言います",
+    "francais": "dire"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "けんかします",
+    "kanji": "喧嘩します",
+    "francais": "se disputer"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "わかれます",
+    "kanji": "別れます",
+    "francais": "rompre"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "はいります",
+    "kanji": "入ります",
+    "francais": "se joindre à"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "あいさつします",
+    "kanji": "挨拶します",
+    "francais": "saluer"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "かんどうします",
+    "kanji": "感動します",
+    "francais": "être ému"
+  },
+  {
+    "categorie": "Verbes",
+    "hiragana": "なきます",
+    "kanji": "泣きます",
+    "francais": "pleurer"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "あかるい",
+    "kanji": "明るい",
+    "francais": "joyeux, lumineux"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "しずか",
+    "kanji": "静か",
+    "francais": "calme"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "ちいさい",
+    "kanji": "小さい",
+    "francais": "petit"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "おおきい",
+    "kanji": "大きい",
+    "francais": "grand"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "ふるい",
+    "kanji": "古い",
+    "francais": "ancien"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "とおい",
+    "kanji": NaN,
+    "francais": "loin"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "ちかい",
+    "kanji": NaN,
+    "francais": "proche"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "にぎやか",
+    "kanji": "賑やか",
+    "francais": "animé"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "せまい",
+    "kanji": NaN,
+    "francais": "étroit"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "ひろい",
+    "kanji": NaN,
+    "francais": "spacieux, large"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "あたらしい",
+    "kanji": "新しい",
+    "francais": "nouveau, neuf"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "やすい",
+    "kanji": "安い",
+    "francais": "bon marché"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "はやい",
+    "kanji": "速い",
+    "francais": "rapide"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "あぶない",
+    "kanji": NaN,
+    "francais": "dangereux"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "ゆうめい",
+    "kanji": "有名",
+    "francais": "célèbre"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "たかい",
+    "kanji": "高い",
+    "francais": "haut"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "むりょう",
+    "kanji": NaN,
+    "francais": "gratuit"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "いそがしい",
+    "kanji": NaN,
+    "francais": "occupé"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "ひま",
+    "kanji": NaN,
+    "francais": "libre"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "すてき",
+    "kanji": "素敵",
+    "francais": "charmant"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "おしゃれ",
+    "kanji": "お洒落",
+    "francais": "élégant"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "しょっぱい",
+    "kanji": NaN,
+    "francais": "salé"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "あまい",
+    "kanji": NaN,
+    "francais": "sucré"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "あたたかい",
+    "kanji": NaN,
+    "francais": "doux"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "けんこうてき",
+    "kanji": NaN,
+    "francais": "sain"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "たいへん",
+    "kanji": NaN,
+    "francais": "difficile, pénible"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "むずかしい",
+    "kanji": NaN,
+    "francais": "difficile, compliqué"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "ながい",
+    "kanji": NaN,
+    "francais": "long"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "おそい",
+    "kanji": NaN,
+    "francais": "lent ou en retard"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "にんき",
+    "kanji": "人気",
+    "francais": "populaire"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "カラフル",
+    "kanji": NaN,
+    "francais": "coloré"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "べんり",
+    "kanji": "便利",
+    "francais": "pratique"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "かるい",
+    "kanji": NaN,
+    "francais": "léger"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "くらい",
+    "kanji": NaN,
+    "francais": "sombre"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "きたない",
+    "kanji": NaN,
+    "francais": "sale"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "あんぜん",
+    "kanji": NaN,
+    "francais": "sûr"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "しんせつ",
+    "kanji": NaN,
+    "francais": "gentil"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "まじめ",
+    "kanji": NaN,
+    "francais": "sérieux"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "まずい",
+    "kanji": NaN,
+    "francais": "mauvais"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "りっぱ",
+    "kanji": NaN,
+    "francais": "splendide"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "しんせん",
+    "kanji": NaN,
+    "francais": "frais"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "きせつ",
+    "kanji": "季節",
+    "francais": "de saison"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "にがい",
+    "kanji": NaN,
+    "francais": "amer"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "ぬるい",
+    "kanji": NaN,
+    "francais": "tiède"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "うすい",
+    "kanji": NaN,
+    "francais": "fin"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "さいあく",
+    "kanji": NaN,
+    "francais": "le pire"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "かたい",
+    "kanji": NaN,
+    "francais": "dur"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "ダサい",
+    "kanji": NaN,
+    "francais": "ringard"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "ひくい",
+    "kanji": NaN,
+    "francais": "bas"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "ひどい",
+    "kanji": NaN,
+    "francais": "terrible"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "つまらない",
+    "kanji": NaN,
+    "francais": "ennuyant"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "さいこう",
+    "kanji": NaN,
+    "francais": "excellent"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "みじかい",
+    "kanji": NaN,
+    "francais": "court"
+  },
+  {
+    "categorie": "Adjectifs",
+    "hiragana": "やわらかい",
+    "kanji": NaN,
+    "francais": "doux"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "おてあらい",
+    "kanji": "お手洗い",
+    "francais": "toilettes"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "かいだん",
+    "kanji": "階段",
+    "francais": "escalier"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "じはんき",
+    "kanji": "自販機",
+    "francais": "distributeur"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "ゴミばこ",
+    "kanji": NaN,
+    "francais": "poubelle"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "でぐち",
+    "kanji": "出口",
+    "francais": "sortie"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "いりぐち",
+    "kanji": "入口",
+    "francais": "entrée"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "コンセント",
+    "kanji": NaN,
+    "francais": "prise électrique"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "のりかえ",
+    "kanji": "乗り換え",
+    "francais": "correspondance"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "かいさっ",
+    "kanji": "改札",
+    "francais": "portillon d'accès"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "ちか",
+    "kanji": "地下",
+    "francais": "sous-sol"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "ホーム",
+    "kanji": NaN,
+    "francais": "le quai"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "エレーベーター",
+    "kanji": NaN,
+    "francais": "ascenseur"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "しゅうてん",
+    "kanji": "終点",
+    "francais": "terminus"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "じんじゃ",
+    "kanji": "神社",
+    "francais": "sanctuaire shintô"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "おてら",
+    "kanji": "お寺",
+    "francais": "temple"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "ところ",
+    "kanji": NaN,
+    "francais": "lieux"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "たてもの",
+    "kanji": "建物",
+    "francais": "bâtiment"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "びじゅつかん",
+    "kanji": "美術館",
+    "francais": "musée"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "ひろば",
+    "kanji": NaN,
+    "francais": "une place"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "うみ",
+    "kanji": "海",
+    "francais": "la mer"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "うけつけ",
+    "kanji": "受付",
+    "francais": "réception"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "しょくどう",
+    "kanji": "食堂",
+    "francais": "cantine"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "いえ",
+    "kanji": "家",
+    "francais": "maison"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "みち",
+    "kanji": "道",
+    "francais": "rue"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "えき",
+    "kanji": "駅",
+    "francais": "gare"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "びょういん",
+    "kanji": "病院",
+    "francais": "hôpital"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "いしゃ",
+    "kanji": "医者",
+    "francais": "médecin"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "ちゅうしゃじょう",
+    "kanji": "駐車場",
+    "francais": "parking"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "しんさつしつ",
+    "kanji": "診察室",
+    "francais": "salle d'examen"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "あたり",
+    "kanji": NaN,
+    "francais": "région"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "としょかん",
+    "kanji": "図書館",
+    "francais": "bibliothèque"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "ドア",
+    "kanji": NaN,
+    "francais": "porte"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "まど",
+    "kanji": NaN,
+    "francais": "fenêtre"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "クローセット",
+    "kanji": NaN,
+    "francais": "placard vêtement"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "おおやさん",
+    "kanji": "大家さん",
+    "francais": "propriétaire"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "やちん",
+    "kanji": "家賃",
+    "francais": "loyer"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "しろ",
+    "kanji": "城",
+    "francais": "château"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "すいぞくかん",
+    "kanji": "水族館",
+    "francais": "aquarium"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "ちず",
+    "kanji": "地図",
+    "francais": "carte"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "きっぷ",
+    "kanji": "切符",
+    "francais": "ticket"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "しま",
+    "kanji": "島",
+    "francais": "île"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "みなと",
+    "kanji": "港",
+    "francais": "port"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "みずぎ",
+    "kanji": "水着",
+    "francais": "maillot de bain"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "みずうみ",
+    "kanji": "湖",
+    "francais": "lac"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "むら",
+    "kanji": "村",
+    "francais": "village"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "まわり",
+    "kanji": NaN,
+    "francais": "alentours"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "もん",
+    "kanji": "門",
+    "francais": "portail"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "げんかん",
+    "kanji": "玄関",
+    "francais": "entrée"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "かべ",
+    "kanji": "壁",
+    "francais": "mur"
+  },
+  {
+    "categorie": "Nom de Lieux",
+    "hiragana": "かびん",
+    "kanji": "花瓶",
+    "francais": "vase"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "わたし",
+    "kanji": "私",
+    "francais": "moi, je"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "ざっし",
+    "kanji": "雑誌",
+    "francais": "magazine"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "きゅうきゅうしゃ",
+    "kanji": "救急車",
+    "francais": "ambulance"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "けいさつ",
+    "kanji": "警察",
+    "francais": "police"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "くすり",
+    "kanji": "薬",
+    "francais": "médicament"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "ぐあい",
+    "kanji": NaN,
+    "francais": "état de santé"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "おもちゃ",
+    "kanji": NaN,
+    "francais": "jouet"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "おまつり",
+    "kanji": "お祭り",
+    "francais": "festival"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "しゃしん",
+    "kanji": "写真",
+    "francais": "photo"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "よてい",
+    "kanji": "予定",
+    "francais": "un plan"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "どうぶつ",
+    "kanji": "動物",
+    "francais": "animal"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "すみ",
+    "kanji": NaN,
+    "francais": "le coin"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "ぬいぐるみ",
+    "kanji": NaN,
+    "francais": "peluche"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "ぶんか",
+    "kanji": "文化",
+    "francais": "culture"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "パソコン",
+    "kanji": NaN,
+    "francais": "ordinateur"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "だんぼう",
+    "kanji": "暖房",
+    "francais": "chauffage"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "ちょうしがわるいです",
+    "kanji": "調子が悪いです",
+    "francais": "je me sens mal"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "やたい",
+    "kanji": NaN,
+    "francais": "stand"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "じこ",
+    "kanji": "事故",
+    "francais": "accident"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "けしき",
+    "kanji": "景色",
+    "francais": "paysage"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "くるま",
+    "kanji": "車",
+    "francais": "voiture"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "イルカ",
+    "kanji": NaN,
+    "francais": "dauphin"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "ねつ",
+    "kanji": "熱",
+    "francais": "fièvre"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "かぜ",
+    "kanji": NaN,
+    "francais": "rhume"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "こうこく",
+    "kanji": "広告",
+    "francais": "publicité"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "れつ",
+    "kanji": NaN,
+    "francais": "file"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "えんぎ",
+    "kanji": "演技",
+    "francais": "jeu (de l'acteur)"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "かいじょう",
+    "kanji": "会場",
+    "francais": "salle"
+  },
+  {
+    "categorie": "Mots divers",
+    "hiragana": "ふんいき",
+    "kanji": "雰囲気",
+    "francais": "atmosphère"
+  }
+]

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanji Papa</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <h1>Kanji Papa</h1>
+    <button onclick="start()">Démarrer</button>
+    <div id="flashcard" style="display:none;">
+      <div id="question"></div>
+      <textarea id="answer" placeholder="Écris ta réponse ici"></textarea>
+      <button onclick="showAnswer()">Afficher la réponse</button>
+      <div id="correction"></div>
+      <button onclick="mark(true)">✔️</button>
+      <button onclick="mark(false)">✖️</button>
+      <div id="progress"></div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
